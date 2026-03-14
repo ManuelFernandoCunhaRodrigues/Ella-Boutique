@@ -1,0 +1,439 @@
+@import url("https://db.onlinewebfonts.com/c/f7d34c9e4c3102c89048d775c27a78f3?family=The+Seasons+Bold");
+@import url("https://db.onlinewebfonts.com/c/7b2f4e99395dcee2673f41661274a830?family=Garet+W05+Regular");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --rose: #bd3c7c;
+    --rose-dark: #9c2c65;
+    --rose-soft: #cc5a90;
+    --cream: #fbf7f6;
+    --cream-deep: #f3eceb;
+    --gold: #d8bb73;
+    --text: #6d4b59;
+    --white: #ffffff;
+    --shadow: 0 20px 45px rgba(189, 60, 124, 0.12);
+    --radius-xl: 36px;
+    --radius-lg: 26px;
+    --radius-md: 20px;
+    --container: 1180px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Garet W05 Regular", Arial, sans-serif;
+    background: linear-gradient(180deg, #fffdfd 0%, var(--cream) 42%, #fffefe 100%);
+    color: var(--text);
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+main {
+    overflow: hidden;
+}
+
+h1,
+h2 {
+    font-family: "The Seasons Bold", Georgia, serif;
+    font-weight: 700;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(251, 247, 246, 0.95);
+    backdrop-filter: blur(12px);
+    border-bottom: 3px solid var(--rose);
+}
+
+.nav {
+    width: min(100%, var(--container));
+    margin: 0 auto;
+    min-height: 86px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 14px 28px;
+}
+
+#img {
+    width: clamp(120px, 16vw, 180px);
+    height: auto;
+    object-fit: contain;
+}
+
+.nav ul {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    list-style: none;
+}
+
+.nav a {
+    text-decoration: none;
+    color: var(--rose);
+    font-size: 1.05rem;
+    transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.nav a:hover {
+    color: var(--rose-dark);
+    transform: translateY(-1px);
+}
+
+.heroSection {
+    min-height: 700px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 80px 7vw;
+    border-bottom: 3px solid var(--rose);
+    background:
+        linear-gradient(90deg, rgba(251, 247, 246, 0.98) 0%, rgba(251, 247, 246, 0.9) 36%, rgba(251, 247, 246, 0.25) 62%, rgba(251, 247, 246, 0.02) 100%),
+        url("./img/background-image-heroSection.png") right center / cover no-repeat;
+}
+
+.heroSection h1 {
+    max-width: 560px;
+    color: var(--rose);
+    font-size: clamp(2.8rem, 5vw, 4.7rem);
+    line-height: 0.95;
+    letter-spacing: -0.03em;
+    margin-bottom: 16px;
+}
+
+.heroSection p {
+    max-width: 470px;
+    font-size: clamp(1.15rem, 2vw, 1.9rem);
+    line-height: 1.45;
+    color: var(--rose-soft);
+}
+
+.heroSection button {
+    margin-top: 28px;
+    min-width: 270px;
+    padding: 17px 30px;
+    border: none;
+    border-radius: 999px;
+    background: linear-gradient(180deg, var(--rose) 0%, #b33776 100%);
+    color: var(--white);
+    font-family: inherit;
+    font-size: 1.55rem;
+    cursor: pointer;
+    box-shadow: 0 14px 28px rgba(189, 60, 124, 0.25);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+
+.heroSection button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 18px 34px rgba(189, 60, 124, 0.32);
+    background: linear-gradient(180deg, #c64a89 0%, var(--rose-dark) 100%);
+}
+
+.segundaParte {
+    padding: 18px 24px 0;
+    background:
+        radial-gradient(circle at top left, rgba(216, 187, 115, 0.08), transparent 30%),
+        linear-gradient(180deg, var(--cream) 0%, #fffcfc 100%);
+}
+
+.segundaParte > .img {
+    width: min(100%, 520px);
+    margin: 0 auto -8px;
+    display: block;
+}
+
+.imgColocoes {
+    width: min(100%, var(--container));
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    align-items: flex-start;
+}
+
+.colecoes {
+    width: min(100%, 230px);
+    min-height: 375px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 10px 18px;
+    border-radius: 28px;
+    background: var(--rose);
+    color: var(--white);
+    box-shadow: var(--shadow);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.imgColocoes > .colecoes:nth-child(-n+4) {
+    margin-top: -18px;
+}
+
+.colecoes:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 24px 40px rgba(189, 60, 124, 0.22);
+}
+
+.colecoes img {
+    display: none;
+}
+
+.colecoes::before {
+    content: "";
+    width: 100%;
+    height: 240px;
+    border-radius: 24px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-bottom: 18px;
+}
+
+.colecoes:nth-child(1)::before {
+    background-image: url("./img/retrato-de-mulher-bonita-feliz-morena-sexy-bonita-com-labios-vermelhos-em-calcas-largas-classicas-sobre-fundo-branco_158538-9385.avif");
+}
+
+.colecoes:nth-child(2)::before {
+    background-image: url("./img/download (7).jpg");
+}
+
+.colecoes:nth-child(3)::before {
+    background-image: url("./img/download (8).jpg");
+}
+
+.colecoes:nth-child(4)::before {
+    background-image: url("./img/mulher-muito-delicada-com-vestido-transparente-voador-no-estudio-loft_633478-2924.avif");
+}
+
+.nomedacolecao {
+    min-height: 66px;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    font-size: 1.06rem;
+    line-height: 1.2;
+    padding: 0 8px;
+}
+
+.bnt_ver_colecao {
+    margin-top: auto;
+    width: calc(100% - 26px);
+    padding: 11px 18px;
+    border: 0;
+    border-radius: 999px;
+    background: var(--white);
+    color: var(--rose);
+    font-size: 1rem;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.colecoes a {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: auto;
+    text-decoration: none;
+}
+
+.colecoes a .bnt_ver_colecao {
+    margin-top: 0;
+}
+
+.bnt_ver_colecao:hover {
+    background: #fff1f7;
+    color: var(--rose-dark);
+    transform: translateY(-2px);
+}
+
+.sobre {
+    width: 100%;
+    margin-top: 72px;
+    padding: 20px 8px 0;
+    display: grid;
+    grid-template-columns: minmax(280px, 390px) minmax(280px, 1fr);
+    align-items: center;
+    gap: 56px;
+}
+
+.sobre .img {
+    display: none;
+}
+
+.sobre img[alt="imagem_da_ella_boutique"] {
+    width: 100%;
+    max-width: 390px;
+    justify-self: center;
+    border-radius: 34px;
+    box-shadow: var(--shadow);
+}
+
+.sobre p {
+    max-width: 620px;
+    font-size: 1.14rem;
+    line-height: 1.62;
+    color: var(--rose-soft);
+}
+
+.sobre p::before {
+    content: "Sobre a Ella Boutique";
+    display: block;
+    margin-bottom: 14px;
+    font-family: "The Seasons Bold", Georgia, serif;
+    font-size: clamp(2.2rem, 4vw, 3.5rem);
+    line-height: 1;
+    color: var(--rose);
+}
+
+.footer {
+    width: 100vw;
+    margin-top: 90px;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+    padding: 34px 24px 42px;
+    text-align: center;
+    background: linear-gradient(180deg, #c14180 0%, var(--rose-dark) 100%);
+    color: var(--white);
+}
+
+.footer h2 {
+    font-size: 2rem;
+    margin-bottom: 12px;
+}
+
+.footer ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    list-style: none;
+    margin-bottom: 16px;
+}
+
+.footer a {
+    color: var(--white);
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.footer p {
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
+
+@media (max-width: 980px) {
+    .heroSection {
+        min-height: 640px;
+        padding: 72px 24px;
+        background-position: 72% center;
+    }
+
+    .heroSection h1 {
+        max-width: 450px;
+    }
+
+    .heroSection p {
+        max-width: 380px;
+    }
+
+    .sobre {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        text-align: center;
+    }
+
+    .sobre p {
+        max-width: 720px;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav {
+        flex-direction: column;
+        justify-content: center;
+        padding: 16px 20px;
+    }
+
+    .nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px 14px;
+    }
+
+    .heroSection {
+        min-height: 580px;
+        align-items: center;
+        text-align: center;
+        background:
+            linear-gradient(180deg, rgba(251, 247, 246, 0.95) 0%, rgba(251, 247, 246, 0.88) 42%, rgba(251, 247, 246, 0.78) 100%),
+            url("./img/background-image-heroSection.png") 68% center / cover no-repeat;
+    }
+
+    .heroSection p {
+        max-width: 520px;
+    }
+
+    .heroSection button {
+        min-width: 230px;
+        font-size: 1.25rem;
+    }
+
+    .segundaParte {
+        padding-inline: 18px;
+    }
+
+    .colecoes {
+        width: min(100%, 320px);
+    }
+
+    .footer ul {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .heroSection {
+        min-height: 520px;
+        padding: 56px 18px;
+    }
+
+    .heroSection h1 {
+        font-size: 2.3rem;
+    }
+
+    .heroSection p {
+        font-size: 1rem;
+    }
+
+    .nomedacolecao {
+        min-height: auto;
+    }
+
+    .sobre {
+        margin-top: 80px;
+    }
+
+    .sobre p {
+        font-size: 1rem;
+    }
+}
