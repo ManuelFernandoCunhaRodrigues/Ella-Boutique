@@ -8,11 +8,11 @@
 }
 
 :root {
-    --rose: #bd3c7c;
+    --rose: #b03971;
     --rose-dark: #9c2c65;
     --rose-soft: #cc5a90;
     --cream: #fbf7f6;
-    --cream-deep: #f3eceb;
+    --cream-deep: #faf7f9;
     --gold: #d8bb73;
     --text: #6d4b59;
     --white: #ffffff;
@@ -103,7 +103,7 @@ h2 {
     border-bottom: 3px solid var(--rose);
     background:
         linear-gradient(90deg, rgba(251, 247, 246, 0.98) 0%, rgba(251, 247, 246, 0.9) 36%, rgba(251, 247, 246, 0.25) 62%, rgba(251, 247, 246, 0.02) 100%),
-        url("./img/background-image-heroSection.png") right center / cover no-repeat;
+        url("/img/background-image-heroSection.webp") right center / cover no-repeat;
 }
 
 .heroSection h1 {
@@ -160,9 +160,9 @@ h2 {
         linear-gradient(180deg, var(--cream) 0%, #fffcfc 100%);
 }
 
-.segundaParte > .img {
+.segundaParte>.img {
     width: min(100%, 520px);
-    margin: 0 auto -8px;
+    margin: 0 auto 60px;
     display: block;
 }
 
@@ -188,10 +188,21 @@ h2 {
     color: var(--white);
     box-shadow: var(--shadow);
     transition: transform 0.25s ease, box-shadow 0.25s ease;
+    
+}
+.animar{
+opacity: 0;
+transform: translateY(40px);
+transition: all 0.6s ease;
 }
 
-.imgColocoes > .colecoes:nth-child(-n+4) {
-    margin-top: -18px;
+.animar.ativo{
+opacity: 1;
+transform: translateY(0);
+}
+
+.imgColocoes>.colecoes:nth-child(-n+4) {
+    margin-top: 10px;
 }
 
 .colecoes:hover {
@@ -215,19 +226,19 @@ h2 {
 }
 
 .colecoes:nth-child(1)::before {
-    background-image: url("./img/retrato-de-mulher-bonita-feliz-morena-sexy-bonita-com-labios-vermelhos-em-calcas-largas-classicas-sobre-fundo-branco_158538-9385.avif");
+    background-image: url("/img/coleção_Essência-Feminina.webp");
 }
 
 .colecoes:nth-child(2)::before {
-    background-image: url("./img/download (7).jpg");
+    background-image: url("/img/coleção_Urban-Chic.webp");
 }
 
 .colecoes:nth-child(3)::before {
-    background-image: url("./img/download (8).jpg");
+    background-image: url("/img/coleção_Flor-de-Seda.webp");
 }
 
 .colecoes:nth-child(4)::before {
-    background-image: url("./img/mulher-muito-delicada-com-vestido-transparente-voador-no-estudio-loft_633478-2924.avif");
+    background-image: url("/img/coleção_brisa_suave.webp");
 }
 
 .nomedacolecao {
