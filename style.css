@@ -408,7 +408,7 @@ transform: translateY(0);
         text-align: center;
         background:
             linear-gradient(180deg, rgba(251, 247, 246, 0.95) 0%, rgba(251, 247, 246, 0.88) 42%, rgba(251, 247, 246, 0.78) 100%),
-            url("./img/background-image-heroSection.png") 68% center / cover no-repeat;
+            url("/img/background-image-heroSection.webp") 68% center / cover no-repeat;
     }
 
     .heroSection p {
